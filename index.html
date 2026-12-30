@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SlabKey - your iPad as a button panel for your Mac</title>
-<meta name="description" content="SlabKey turns your iPad into a panel of buttons and live tiles for your Mac. Over Wi-Fi, nothing to install on the iPad.">
+<meta name="description" content="A Mac app that turns your iPad into a button panel. Over Wi-Fi, Safari is all the iPad needs.">
 <link rel="stylesheet" href="style.css?v=2">
 <link rel="icon" href="icon.png">
 </head>
@@ -29,74 +29,72 @@
 <div id="content">
 
 <h2>What is it?</h2>
-<p>SlabKey is a small menu bar app for the Mac. It turns your iPad into a panel of big buttons and live tiles that control the Mac.
-The iPad just opens a page in Safari. There is nothing to install on it, no account and no cloud.</p>
+<p>A small Mac app that lives in the menu bar. It turns your iPad into a panel of big buttons for controlling your Mac.
+You don't install anything on the iPad, Safari is enough. No account, no cloud.</p>
 
-<h2>What can a button do?</h2>
+<h2>What a button can do</h2>
 <ul>
-  <li>Open, switch, hide or quit an app</li>
-  <li>Snap the active window to a half, a third or a quarter of the screen</li>
-  <li>Press a keyboard shortcut, open a link or a file, run an Apple Shortcut</li>
-  <li>Set up a whole scene: several apps with their windows in place</li>
-  <li>Change the volume, mute the microphone, pick the audio output</li>
-  <li>Jump to another desktop (Space) or to an app on it</li>
+  <li>open, hide and quit apps</li>
+  <li>snap a window to half, a third or a quarter of the screen</li>
+  <li>keyboard shortcuts, links, files and Apple Shortcuts</li>
+  <li>scenes: several apps at once, each in its spot</li>
+  <li>volume, mic and audio output</li>
+  <li>jump to another desktop</li>
 </ul>
-<p>Tiles can also show live data: clock, CPU, memory, battery, network, your next meeting, Home Assistant devices,
-or the output of your own script.</p>
-<p>You change the layout in an editor on the Mac. Every change shows up on the iPad right away.</p>
+<p>Tiles can also show live stuff: CPU, RAM, battery, your next meeting, Home Assistant or the output of your own script.
+You set up the layout in an editor on the Mac and see it on the iPad right away.</p>
 
 <h2><a name="download"></a>Download</h2>
 <div class="box">
-  <b>SlabKey is in private beta.</b> A public download will appear here soon.<br><br>
-  <span class="button disabled">Download for Mac (soon)</span>
+  It's a closed beta for now. The download link will show up here.<br><br>
+  <span class="button disabled">Download (soon)</span>
 </div>
 <table class="spec">
   <tr><td>Mac</td><td>macOS 15 or newer</td></tr>
-  <tr><td>iPad</td><td>Any iPad with Safari, on the same network as the Mac</td></tr>
-  <tr><td>Price</td><td>Free</td></tr>
+  <tr><td>iPad</td><td>any with Safari, on the same network as the Mac</td></tr>
+  <tr><td>Price</td><td>free</td></tr>
   <tr><td>Languages</td><td>English, Polish</td></tr>
 </table>
 
 <h2><a name="install"></a>Install</h2>
-<p>SlabKey is not notarized by Apple yet, so the first time macOS stops it and you need to allow it once by hand.</p>
+<p>I don't have a paid Apple developer account, so the app isn't verified by Apple and macOS will block it the first time. There are two ways around it.</p>
 
-<p><b>Option 1: allow it in System Settings</b></p>
+<p><b>Option 1: click through it</b></p>
 <ol>
-  <li>Open the downloaded <code>SlabKey.dmg</code> and drag <b>SlabKey</b> into <b>Applications</b>.</li>
-  <li>Open SlabKey from Applications. macOS says it <i>could not verify</i> the app. Click <b>Done</b>.</li>
-  <li>Open <b>System Settings &rarr; Privacy &amp; Security</b> and scroll down to <i>Security</i>.</li>
-  <li>Next to <i>&quot;SlabKey&quot; was blocked&hellip;</i> click <b>Open Anyway</b>, then <b>Open Anyway</b> again and enter your password.</li>
-  <li>The SlabKey icon appears in the menu bar. When asked, allow <b>Accessibility</b> so buttons can move windows and press keys.</li>
+  <li>Open <code>SlabKey.dmg</code> and drag SlabKey to Applications.</li>
+  <li>Open SlabKey. macOS says it can't verify it. Click <b>Done</b>.</li>
+  <li>Go to <b>System Settings &rarr; Privacy &amp; Security</b> and scroll down.</li>
+  <li>Click <b>Open Anyway</b>, confirm and enter your password.</li>
+  <li>When SlabKey asks for <b>Accessibility</b>, say yes. Without it, it can't move windows or press keys.</li>
 </ol>
 
-<p><b>Option 2: one command in Terminal</b></p>
-<p>Open <b>Terminal</b> (in Applications &rarr; Utilities), paste this line and press Return:</p>
+<p><b>Option 2: Terminal</b></p>
+<p>Paste this into Terminal and hit Return:</p>
 <pre>curl -fsSL https://mklobucki.github.io/slabkey/install.sh | sh</pre>
-<p class="small">It downloads the latest version from GitHub, puts it in Applications and starts it. Files downloaded this way skip the
-macOS block, so there is nothing to click. You can <a href="install.sh">read the script</a> before running it.
-Run the same line again to update.</p>
+<p class="small">The script grabs the latest version from GitHub, drops it into Applications and starts it, no clicking in Settings.
+Run the same command to update. If you'd rather check what it does first, <a href="install.sh">here's the script</a>.</p>
 
 <h2><a name="help"></a>Help</h2>
 <p><b>How do I connect the iPad?</b><br>
-Click the SlabKey icon in the menu bar and choose <i>Pair iPad&hellip;</i>. Scan the QR code with the iPad and follow the steps.
-The first time, the iPad installs a certificate made only for your Mac, so the connection is encrypted.
-Then add the page to the Home Screen and it opens full screen, like an app.</p>
+SlabKey icon in the menu bar &rarr; <i>Pair iPad&hellip;</i> and scan the QR code. The first time, the iPad installs a certificate so the connection is encrypted.
+If you want, you can add the page to your Home Screen. It's easier to use that way.</p>
 
-<p><b>Why does SlabKey ask for Accessibility access?</b><br>
-macOS needs it to move windows and press keys for you. Without it, those buttons do nothing. The rest still works.</p>
+<p><b>Why Accessibility?</b><br>
+Without it macOS won't let the app touch windows or the keyboard. Everything else works without it.</p>
 
-<p><b>Does my data leave my Mac?</b><br>
-No. The iPad talks straight to your Mac over your own network. See the <a href="privacy.html">privacy policy</a>.</p>
+<p><b>Does my data go anywhere?</b><br>
+No. The iPad talks straight to your Mac on your own network. More in the <a href="privacy.html">privacy policy</a>.</p>
 
-<p><b>The iPad says &quot;disconnected&quot;.</b><br>
-Check that the Mac is awake, SlabKey is running and both devices are on the same Wi-Fi. The page reconnects on its own.</p>
+<p><b>The iPad says &quot;disconnected&quot;</b><br>
+Check that the Mac is awake, SlabKey is running and both devices are on the same Wi-Fi.</p>
 
-<p><b>Found a bug or have an idea?</b> Report it on <a href="https://github.com/mklobucki/slabkey/issues">GitHub</a>. Anything else: specjalny-naloty8u [at] icloud.com.</p>
+<p><b>Found a bug or have an idea?</b><br>
+Post it on <a href="https://github.com/mklobucki/slabkey/issues">GitHub</a>. For anything else, write to specjalny-naloty8u [at] icloud.com.</p>
 
 </div>
 <div id="footer">
   &copy; 2026 SlabKey &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a><br>
-  <span class="small">Not affiliated with Apple Inc. iPad, Mac and Safari are trademarks of Apple Inc.</span>
+  <span class="small">I have nothing to do with Apple. iPad, Mac and Safari are trademarks of Apple Inc.</span>
 </div>
 </div>
 </body>
