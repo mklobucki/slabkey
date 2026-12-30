@@ -123,6 +123,16 @@ pre {
 code { font: 13px Monaco, "Courier New", monospace; color: #ffc6f0; background: #2a0b48; padding: 0 4px; }
 .small { font-size: 12px; color: #a998c8; }
 
+.shot { margin: 14px 0 18px; text-align: center; }
+.shot img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #00f0ff;
+  border-radius: 6px;
+  box-shadow: 0 0 14px rgba(0, 240, 255, .6), 0 0 40px rgba(255, 47, 208, .25);
+}
+.shot .small { display: block; margin-top: 4px; }
+
 #footer {
   text-align: center;
   padding: 14px 10px;
