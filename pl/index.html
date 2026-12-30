@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SlabKey - iPad jako panel przycisków do Maca</title>
+<meta name="description" content="SlabKey zamienia iPada w panel przycisków i kafelków do Maca. Po Wi-Fi, bez instalowania niczego na iPadzie.">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../icon.png">
+</head>
+<body>
+<div id="page">
+<div id="header">
+  <img src="../icon.png" alt="Ikona SlabKey">
+  <h1>SlabKey</h1>
+  <p>iPad jako panel przycisków do Maca</p>
+</div>
+<div id="nav">
+  <span class="lang"><a href="../">EN</a> | <b>PL</b></span>
+  <a href="./">Start</a> |
+  <a href="#pobierz">Pobierz</a> |
+  <a href="#instalacja">Instalacja</a> |
+  <a href="#pomoc">Pomoc</a> |
+  <a href="privacy.html">Prywatność</a> |
+  <a href="terms.html">Warunki</a>
+</div>
+<div id="content">
+
+<h2>Co to jest?</h2>
+<p>SlabKey to mała aplikacja w pasku menu Maca. Zamienia iPada w panel dużych przycisków i kafelków, którymi sterujesz Makiem.
+iPad otwiera po prostu stronę w Safari. Nie trzeba na nim nic instalować, nie ma konta ani chmury.</p>
+
+<h2>Co może zrobić przycisk?</h2>
+<ul>
+  <li>Otworzyć, przełączyć, ukryć albo zamknąć aplikację</li>
+  <li>Ustawić aktywne okno na połowie, tercji albo ćwiartce ekranu</li>
+  <li>Nacisnąć skrót klawiszowy, otworzyć link lub plik, uruchomić skrót z aplikacji Skróty</li>
+  <li>Ustawić całą scenę: kilka aplikacji z oknami na swoich miejscach</li>
+  <li>Zmienić głośność, wyciszyć mikrofon, wybrać wyjście dźwięku</li>
+  <li>Przeskoczyć na inne biurko albo do aplikacji na nim</li>
+</ul>
+<p>Kafelki pokazują też dane na żywo: zegar, procesor, pamięć, baterię, sieć, najbliższe spotkanie, urządzenia z Home Assistant
+albo wynik Twojego skryptu.</p>
+<p>Układ zmieniasz w edytorze na Macu. Każda zmiana od razu pojawia się na iPadzie.</p>
+
+<h2><a name="pobierz"></a>Pobierz</h2>
+<div class="box">
+  <b>SlabKey jest w zamkniętej becie.</b> Publiczna wersja do pobrania pojawi się tutaj wkrótce.<br><br>
+  <span class="button disabled">Pobierz na Maca (wkrótce)</span>
+</div>
+<table class="spec">
+  <tr><td>Mac</td><td>macOS 15 lub nowszy</td></tr>
+  <tr><td>iPad</td><td>Dowolny iPad z Safari, w tej samej sieci co Mac</td></tr>
+  <tr><td>Cena</td><td>Za darmo</td></tr>
+  <tr><td>Języki</td><td>polski, angielski</td></tr>
+</table>
+
+<h2><a name="instalacja"></a>Instalacja</h2>
+<p>SlabKey nie jest jeszcze notaryzowany przez Apple, dlatego za pierwszym razem macOS go zatrzyma i trzeba go raz dopuścić ręcznie.</p>
+
+<p><b>Sposób 1: dopuszczenie w Ustawieniach systemowych</b></p>
+<ol>
+  <li>Otwórz pobrany plik <code>SlabKey.dmg</code> i przeciągnij <b>SlabKey</b> do <b>Aplikacji</b>.</li>
+  <li>Uruchom SlabKey z Aplikacji. macOS napisze, że <i>nie może zweryfikować</i> aplikacji. Kliknij <b>Gotowe</b>.</li>
+  <li>Otwórz <b>Ustawienia systemowe &rarr; Prywatność i ochrona</b> i przewiń w dół do sekcji <i>Ochrona</i>.</li>
+  <li>Przy komunikacie <i>Zablokowano &bdquo;SlabKey&rdquo;&hellip;</i> kliknij <b>Otwórz mimo to</b>, potem jeszcze raz <b>Otwórz mimo to</b> i podaj hasło.</li>
+  <li>W pasku menu pojawi się ikona SlabKey. Gdy aplikacja poprosi, włącz zgodę na <b>Dostępność</b>, żeby przyciski mogły przesuwać okna i naciskać klawisze.</li>
+</ol>
+
+<p><b>Sposób 2: jedna komenda w Terminalu</b></p>
+<p>Otwórz <b>Terminal</b> (Aplikacje &rarr; Narzędzia), wklej tę linię i naciśnij Return:</p>
+<pre>curl -fsSL https://mklobucki.github.io/slabkey/install.sh | sh</pre>
+<p class="small">Komenda pobiera najnowszą wersję z GitHuba, wkłada ją do Aplikacji i uruchamia. Pliki pobrane w ten sposób omijają
+blokadę macOS, więc nie trzeba nic klikać. Przed uruchomieniem możesz <a href="../install.sh">przeczytać skrypt</a>.
+Ta sama linia służy do aktualizacji.</p>
+
+<h2><a name="pomoc"></a>Pomoc</h2>
+<p><b>Jak połączyć iPada?</b><br>
+Kliknij ikonę SlabKey w pasku menu i wybierz <i>Sparuj iPada&hellip;</i>. Zeskanuj iPadem kod QR i przejdź przez kolejne kroki.
+Za pierwszym razem iPad instaluje certyfikat wystawiony tylko dla Twojego Maca, dzięki czemu połączenie jest szyfrowane.
+Potem dodaj stronę do ekranu początkowego, a otworzy się na pełnym ekranie, jak aplikacja.</p>
+
+<p><b>Po co SlabKey prosi o zgodę na Dostępność?</b><br>
+macOS wymaga jej do przesuwania okien i naciskania klawiszy. Bez niej te przyciski nic nie robią, reszta działa normalnie.</p>
+
+<p><b>Czy moje dane wychodzą z Maca?</b><br>
+Nie. iPad łączy się bezpośrednio z Makiem w Twojej sieci. Szczegóły w <a href="privacy.html">polityce prywatności</a>.</p>
+
+<p><b>iPad pokazuje &bdquo;rozłączono&rdquo;.</b><br>
+Sprawdź, czy Mac nie śpi, SlabKey działa, a oba urządzenia są w tej samej sieci Wi-Fi. Strona połączy się ponownie sama.</p>
+
+<p><b>Znalazłeś błąd albo masz pomysł?</b> Zgłoś go na <a href="https://github.com/mklobucki/slabkey/issues">GitHubie</a>. W innych sprawach: specjalny-naloty8u [at] icloud.com.</p>
+
+</div>
+<div id="footer">
+  &copy; 2026 SlabKey &middot; <a href="privacy.html">Prywatność</a> &middot; <a href="terms.html">Warunki</a><br>
+  <span class="small">Projekt niezwiązany z Apple Inc. iPad, Mac i Safari są znakami towarowymi Apple Inc.</span>
+</div>
+</div>
+</body>
+</html>

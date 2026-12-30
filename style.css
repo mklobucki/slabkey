@@ -1,0 +1,86 @@
+/* SlabKey — plain 2000s homepage style */
+body {
+  margin: 0;
+  padding: 20px 10px;
+  background: #d7dde8;
+  color: #000;
+  font: 13px/1.5 Verdana, Tahoma, Geneva, sans-serif;
+}
+#page {
+  max-width: 720px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #7f8ba3;
+}
+#header {
+  background: #2b4a80;
+  color: #fff;
+  padding: 12px 16px;
+  border-bottom: 3px solid #f5a623;
+}
+#header img { float: left; width: 48px; height: 48px; margin-right: 12px; border: 1px solid #fff; }
+#header h1 { margin: 0; font: bold 26px Georgia, "Times New Roman", serif; letter-spacing: 1px; }
+#header p { margin: 2px 0 0; font-size: 12px; color: #cfdaf0; }
+#header:after { content: ""; display: block; clear: both; }
+#nav {
+  background: #e8ecf4;
+  border-bottom: 1px solid #7f8ba3;
+  padding: 5px 16px;
+  font-size: 12px;
+}
+#nav a { margin-right: 4px; }
+#nav .lang { float: right; }
+#content { padding: 6px 16px 16px; }
+h2 {
+  font-size: 15px;
+  color: #2b4a80;
+  border-bottom: 1px dotted #7f8ba3;
+  margin: 20px 0 8px;
+  padding-bottom: 2px;
+}
+a { color: #0033cc; }
+a:visited { color: #663399; }
+a:hover { color: #cc0000; }
+ul { padding-left: 22px; }
+.box {
+  background: #fffbe6;
+  border: 1px solid #e0c060;
+  padding: 8px 12px;
+  margin: 12px 0;
+}
+.button {
+  display: inline-block;
+  padding: 4px 14px;
+  background: #e0e0e0;
+  border: 2px outset #f4f4f4;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+}
+.button:visited { color: #000; }
+.button.disabled { color: #808080; }
+table.spec { border-collapse: collapse; margin: 8px 0; }
+table.spec td { border: 1px solid #b8c0d0; padding: 3px 8px; vertical-align: top; }
+table.spec td:first-child { background: #f0f3f8; font-weight: bold; white-space: nowrap; }
+.small { font-size: 11px; color: #555; }
+ol { padding-left: 26px; }
+ol li { margin-bottom: 4px; }
+pre {
+  background: #000;
+  color: #33ff33;
+  font: 12px/1.4 Monaco, "Courier New", monospace;
+  padding: 8px 10px;
+  border: 2px inset #c0c0c0;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+code { font: 12px Monaco, "Courier New", monospace; background: #eef1f6; padding: 0 3px; }
+#footer {
+  border-top: 1px solid #7f8ba3;
+  background: #e8ecf4;
+  padding: 8px 16px;
+  font-size: 11px;
+  color: #444;
+  text-align: center;
+}
