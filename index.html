@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SlabKey - your iPad as a button panel for your Mac</title>
 <meta name="description" content="A Mac app that turns your iPad into a button panel. Over Wi-Fi, Safari is all the iPad needs.">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 <link rel="icon" href="icon.png">
 </head>
 <body>
@@ -70,11 +70,12 @@ You don't install anything on the iPad, Safari is enough. No account, no cloud.<
 
 <h2><a name="download"></a>Download</h2>
 <div class="box">
-  It's a closed beta for now. The download link will show up here.<br><br>
-  <span class="button disabled">Download (soon)</span>
+  It's a beta, so something may not work. If you hit a bug, let me know.<br><br>
+  <a class="button" href="https://github.com/mklobucki/slabkey/releases/latest/download/SlabKey.dmg">Download SlabKey</a><br><br>
+  <span class="small"><a href="https://github.com/mklobucki/slabkey/releases">All versions</a></span>
 </div>
 <table class="spec">
-  <tr><td>Mac</td><td>macOS 15 or newer</td></tr>
+  <tr><td>Mac</td><td>with an Apple chip (M1 or newer), macOS 15 or newer</td></tr>
   <tr><td>iPad</td><td>any with Safari, on the same network as the Mac</td></tr>
   <tr><td>Price</td><td>free</td></tr>
   <tr><td>Languages</td><td>English, Polish</td></tr>
@@ -89,7 +90,7 @@ You don't install anything on the iPad, Safari is enough. No account, no cloud.<
   <li>Open SlabKey. macOS says it can't verify it. Click <b>Done</b>.</li>
   <li>Go to <b>System Settings &rarr; Privacy &amp; Security</b> and scroll down.</li>
   <li>Click <b>Open Anyway</b>, confirm and enter your password.</li>
-  <li>When SlabKey asks for <b>Accessibility</b>, say yes. Without it, it can't move windows or press keys.</li>
+  <li>SlabKey opens a window and walks you through the rest: the <b>Accessibility</b> permission, the certificate and connecting the iPad.</li>
 </ol>
 
 <p><b>Option 2: Terminal</b></p>
@@ -100,8 +101,8 @@ After that SlabKey tells you when there's a new version, and you update it from 
 
 <h2><a name="help"></a>Help</h2>
 <p><b>How do I connect the iPad?</b><br>
-SlabKey icon in the menu bar &rarr; <i>Pair iPad&hellip;</i> and scan the QR code. The first time, the iPad installs a certificate so the connection is encrypted.
-If you want, you can add the page to your Home Screen. It's easier to use that way.</p>
+The first time you open it, SlabKey shows you what to do. Later: SlabKey icon in the menu bar &rarr; <i>Pair iPad&hellip;</i>
+You install a certificate on the iPad once, so the connection is encrypted, then scan the QR code, add the page to the Home Screen and enter the code from the Mac.</p>
 
 <p><b>Why Accessibility?</b><br>
 Without it macOS won't let the app touch windows or the keyboard. Everything else works without it.</p>
@@ -109,7 +110,7 @@ Without it macOS won't let the app touch windows or the keyboard. Everything els
 <p><b>Does my data go anywhere?</b><br>
 No. The iPad talks straight to your Mac on your own network. More in the <a href="privacy.html">privacy policy</a>.</p>
 
-<p><b>The iPad says &quot;disconnected&quot;</b><br>
+<p><b>The iPad says &quot;No connection to the Mac&quot;</b><br>
 Check that the Mac is awake, SlabKey is running and both devices are on the same Wi-Fi.</p>
 
 <p><b>Found a bug or have an idea?</b><br>

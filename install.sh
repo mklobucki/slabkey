@@ -3,6 +3,9 @@
 # Downloads the latest release, puts SlabKey.app in /Applications and starts it.
 set -eu
 
+[ "$(uname -s)" = Darwin ] && [ "$(sysctl -n hw.optional.arm64 2>/dev/null)" = 1 ] || { echo "SlabKey needs a Mac with an Apple chip (M1 or newer)" >&2; exit 1; }
+[ "$(sw_vers -productVersion | cut -d. -f1)" -ge 15 ] || { echo "SlabKey needs macOS 15 or newer" >&2; exit 1; }
+
 URL="https://github.com/mklobucki/slabkey/releases/latest/download/SlabKey.zip"
 DEST="/Applications/SlabKey.app"
 TMP="$(mktemp -d)"

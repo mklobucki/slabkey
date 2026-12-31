@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SlabKey - iPad jako panel przycisków do Maca</title>
 <meta name="description" content="Apka na Maca, która robi z iPada panel z przyciskami. Po Wi-Fi, na iPadzie wystarczy Safari.">
-<link rel="stylesheet" href="../style.css?v=3">
+<link rel="stylesheet" href="../style.css?v=4">
 <link rel="icon" href="../icon.png">
 </head>
 <body>
@@ -71,11 +71,12 @@ Na iPadzie nic nie instalujesz, wystarczy Safari. Nie ma konta ani chmury.</p>
 
 <h2><a name="pobierz"></a>Pobierz</h2>
 <div class="box">
-  Na razie trwa zamknięta beta. Link do pobrania pojawi się tutaj.<br><br>
-  <span class="button disabled">Pobierz (wkrótce)</span>
+  To beta, więc coś może nie zadziałać. Jak trafisz na błąd, daj znać.<br><br>
+  <a class="button" href="https://github.com/mklobucki/slabkey/releases/latest/download/SlabKey.dmg">Pobierz SlabKey</a><br><br>
+  <span class="small"><a href="https://github.com/mklobucki/slabkey/releases">Wszystkie wersje</a></span>
 </div>
 <table class="spec">
-  <tr><td>Mac</td><td>macOS 15 lub nowszy</td></tr>
+  <tr><td>Mac</td><td>z procesorem Apple (M1 lub nowszy), macOS 15 lub nowszy</td></tr>
   <tr><td>iPad</td><td>dowolny z Safari, w tej samej sieci co Mac</td></tr>
   <tr><td>Cena</td><td>0 zł</td></tr>
   <tr><td>Języki</td><td>polski, angielski</td></tr>
@@ -90,7 +91,7 @@ Na iPadzie nic nie instalujesz, wystarczy Safari. Nie ma konta ani chmury.</p>
   <li>Odpal SlabKey. macOS napisze, że nie może jej zweryfikować. Kliknij <b>Gotowe</b>.</li>
   <li>Wejdź w <b>Ustawienia systemowe &rarr; Prywatność i ochrona</b> i przewiń na dół.</li>
   <li>Kliknij <b>Otwórz mimo to</b>, potwierdź i wpisz hasło.</li>
-  <li>Kiedy SlabKey zapyta o <b>Dostępność</b>, zgódź się. Bez tego nie przesunie okien ani nie naciśnie klawiszy.</li>
+  <li>SlabKey otworzy okno i przeprowadzi cię przez resztę: zgodę na <b>Dostępność</b>, certyfikat i połączenie iPada.</li>
 </ol>
 
 <p><b>Sposób 2: Terminal</b></p>
@@ -101,8 +102,8 @@ Potem SlabKey sam da znać, że jest nowa wersja, i zaktualizujesz go z menu. Je
 
 <h2><a name="pomoc"></a>Pomoc</h2>
 <p><b>Jak podłączyć iPada?</b><br>
-Ikona SlabKey w pasku menu &rarr; <i>Sparuj iPada&hellip;</i> i zeskanuj kod QR. Za pierwszym razem iPad zainstaluje certyfikat, żeby połączenie było szyfrowane.
-Jeśli chcesz, możesz dodać stronę do ekranu początkowego. Wygodniej się wtedy z niej korzysta.</p>
+Przy pierwszym uruchomieniu SlabKey sam pokaże, co robić. Później: ikona SlabKey w pasku menu &rarr; <i>Sparuj iPada&hellip;</i>
+Raz instalujesz na iPadzie certyfikat, żeby połączenie było szyfrowane, potem skanujesz kod QR, dodajesz stronę do ekranu początkowego i wpisujesz kod z Maca.</p>
 
 <p><b>Po co ta Dostępność?</b><br>
 Bez niej macOS nie pozwoli ruszać oknami ani klawiaturą. Reszta działa i bez tego.</p>
@@ -110,7 +111,7 @@ Bez niej macOS nie pozwoli ruszać oknami ani klawiaturą. Reszta działa i bez 
 <p><b>Czy moje dane gdzieś lecą?</b><br>
 Nie. iPad łączy się prosto z Makiem w twojej sieci. Więcej w <a href="privacy.html">polityce prywatności</a>.</p>
 
-<p><b>iPad pisze &bdquo;rozłączono&rdquo;</b><br>
+<p><b>iPad pisze &bdquo;Brak połączenia z Makiem&rdquo;</b><br>
 Sprawdź, czy Mac nie śpi, SlabKey działa, a oba urządzenia są w tym samym Wi-Fi.</p>
 
 <p><b>Błąd albo pomysł?</b><br>
